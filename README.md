@@ -1,12 +1,17 @@
 # pipecat-getstream
 
+<!-- prettier-ignore -->
+> [!WARNING]
+> This project is deprecated and no longer maintained. The repository is
+> archived and the package doesn't receive updates or fixes. To build voice
+> and video AI agents with Stream, use
+> [Stream Agents](https://getstream.io/agents/).
+
 [![PyPI](https://img.shields.io/pypi/v/pipecat-getstream)](https://pypi.org/project/pipecat-getstream/)
 
 A [GetStream.io](https://getstream.io/) WebRTC transport for [Pipecat](https://github.com/pipecat-ai/pipecat) — the open-source framework for building conversational AI agents.
 
 This plugin enables bidirectional audio and video streaming between Pipecat pipelines and GetStream video calls, allowing you to build voice and multimodal AI agents that interact with users through GetStream's real-time communication infrastructure.
-
-> **Maintained by [GetStream](https://github.com/GetStream).**
 
 ## Features
 
