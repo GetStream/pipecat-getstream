@@ -3,8 +3,8 @@
 <!-- prettier-ignore -->
 > [!WARNING]
 > This project is deprecated and no longer maintained. The repository is
-> archived and the package doesn't receive updates or fixes. To build voice
-> and video AI agents with Stream, use
+> archived and the package doesn't receive updates or fixes. To build text
+> and voice AI agents with Stream, use
 > [Stream Agents](https://getstream.io/agents/).
 
 [![PyPI](https://img.shields.io/pypi/v/pipecat-getstream)](https://pypi.org/project/pipecat-getstream/)
